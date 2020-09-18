@@ -1,5 +1,3 @@
-Welcome to the aide_validation wiki!
-
 Run the following commands to your terminal or console to setup our repository for development work:
 
 1. `git clone https://github.com/AguaClara/aide_validation.git`
